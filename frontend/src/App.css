@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  background: #090d1b;
+  color: #f1f5ff;
+}
+
+#root {
+  min-height: 100vh;
+  padding: 35px 18px;
+}
+
+#root > div {
+  max-width: 850px;
+  margin: auto;
+}
+
+h1 {
+  color: #a78bfa;
+  font-size: 32px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+h2, h3 {
+  color: #c4b5fd;
+}
+
+p {
+  color: #b8c2d9;
+  line-height: 1.7;
+}
+
+button {
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  margin: 8px 5px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px #7c3aed55;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+input, textarea {
+  background: #151c30;
+  color: white;
+  border: 1px solid #374568;
+  border-radius: 9px;
+  padding: 12px;
+  margin: 8px 0;
+  max-width: 100%;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #8b5cf6;
+}
+
+input[type="file"] {
+  width: 100%;
+  cursor: pointer;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #28334d;
+  margin: 35px 0;
+}
+
+strong {
+  color: #c4b5fd;
+}
+
+@media (max-width: 600px) {
+  #root {
+    padding: 22px 12px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  button {
+    max-width: 100%;
+  }
+}
