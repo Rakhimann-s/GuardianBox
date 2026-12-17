@@ -71,6 +71,7 @@ app.use(cors({
   origin: [
     "http://localhost:5173",
     "https://guardianbox.pages.dev",
+    "https://a6e9400d.guardianbox.pages.dev",
   ],
   methods: ["GET", "POST"],
   exposedHeaders: [
