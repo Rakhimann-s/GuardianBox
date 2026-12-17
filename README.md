@@ -113,3 +113,6 @@ Verification results:
 Result: The uploaded object was stored as encrypted data rather than the original plaintext.
 
 Note: This test confirms that the stored object is not identical to the original plaintext. It does not independently prove the strength of the encryption.
+# GuardianBox
+Zero-Knowledge Encrypted File Sharing System
+
