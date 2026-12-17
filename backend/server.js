@@ -68,7 +68,10 @@ const PORT = process.env.PORT || 5000;
 
 // Middleware
 app.use(cors({
-  origin: "http://localhost:5173",
+  origin: [
+    "http://localhost:5173",
+    "https://guardianbox.pages.dev",
+  ],
   methods: ["GET", "POST"],
   exposedHeaders: [
     "X-File-IV",
